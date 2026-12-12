@@ -1,0 +1,26 @@
+{
+  "name": "Tiếng Anh 11 - Nguyễn Trà My",
+  "short_name": "Trà My Anh 11",
+  "description": "Ứng dụng học Tiếng Anh lớp 11 Global Success dành riêng cho bé Nguyễn Trà My - Tối ưu điện thoại Redmi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFDF7",
+  "theme_color": "#0EA5E9",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
